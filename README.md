@@ -4,7 +4,7 @@
 
 ## 当前版本
 
-- 最新版本：`v1.6.26`
+- 最新版本：`v1.7.0`
 - Manifest：`firmware/latest.json`
 - 版本清单：`firmware/versions.json`
 
@@ -23,6 +23,9 @@
 
 ## 最近版本
 
+- `v1.7.0`
+  - app sha256: `13e4ba9bf0b0d8c05937c6eb19d9f64c6cc54855ecc6f11cfbf87b4009122604`
+  - merged sha256: `41b3c3530dbf901ad27a7c8077e487dfd9cde93ab1e7609b5ba137868dec1b28`
 - `v1.6.26`
   - app sha256: `10f7adf7a61828cf8e3b9cc0ad20975fd1ddb691ea710b9168ad81a11a518322`
   - merged sha256: `589ee33390cd8782c474793d4cccd431343439579e88a837f496c68a844550bf`
@@ -50,6 +53,3 @@
 - `v1.6.18`
   - app sha256: `9ca2c5982fce0c435c0463f32ac1bf3882ea903cfc6837bc32d891bcdaa37138`
   - merged sha256: `a0016cbfb1cfab8b7d0c9b8efd5e1f1d70b05139356be1624a72348926f94556`
-- `v1.6.17`
-  - app sha256: `39636e7faecf4da977440f2e266365a8b3bf62a5c4b28a3a08bdf7c3010fb9bb`
-  - merged sha256: `be55b91d62bc67ce34ad0d11f0000835e80ec6139cec672aeea163fbbab9e3f7`
